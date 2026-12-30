@@ -322,6 +322,7 @@ const OpenArgs = struct {
 };
 
 fn finishRank(a: OpenArgs) !Loaded {
+    std.log.err("P2PTRACE: finishRank entered (world={d})", .{a.p.world});
     const own = a.own;
     const set = own.e.settings;
     const gpa = own.gpa;
@@ -338,6 +339,7 @@ fn finishRank(a: OpenArgs) !Loaded {
     // the group's own RoCE path (every rank or none), unless TF_GLM_ROCE_MULTI=1 lends fabric/tp's wire
     if (ranks.ownRoce(set, p.world)) try own.group.openRoce(gpa, io, ctx.d, own.e.stream, roce_bytes);
     errdefer if (own.group.fast) |f| f.deinit();
+    std.log.err("P2PTRACE: about to call cuda_p2p.open", .{});
     try @import("cuda_p2p.zig").open(gpa, ctx.d, &own.group, own.e.stream, own.e.m.glue.p2p_gather); // both ranks, or neither
     errdefer if (own.group.p2p) |x| {
         x.deinit();

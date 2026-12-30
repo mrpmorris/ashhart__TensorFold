@@ -31,6 +31,7 @@ fn environment(name: [:0]const u8) ?[]const u8 {
 
 /// Both ranks call it after NCCL and the engine are up; a rank that wants it off, or cannot map it, keeps both on NCCL.
 pub fn open(gpa: std.mem.Allocator, d: *const cuda.Driver, g: *cuda.tp_group.Group, s: cuda.Stream, f: cuda.Function) !void {
+    std.log.err("P2PTRACE: cuda_p2p.open entered (world={d}, fast={any})", .{ g.world, g.fast != null });
     if (g.world != 2 or g.fast != null) return; // RoCE already carries a two-host pair's small gathers
     // a bad value turns it off on this rank: the other rank still meets it in openP2p's exchange, so neither waits
     const set = Settings.read(&environment) catch blk: {
