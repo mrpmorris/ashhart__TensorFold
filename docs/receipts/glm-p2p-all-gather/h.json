@@ -1,15 +1,15 @@
 {
   "arch": "x86_64",
   "arm": "head",
-  "binary_sha256": "c7926bf08b053501c568e9bdef5d325c1048882e0431773ccf8f9f1b9cce834a",
+  "binary_sha256": "9c56092a041eee7ffcf7c71313d336b85f4229be29713dba16266b0a8cf74fdd",
   "checkpoint_id": "Mia-AiLab/GLM-5.3-Flash-EXL3-4bpw-TensorFold@76c0b5173166d2795dd48860f45d8224817f894c",
   "chip": "rtx-pro-6000-blackwell-maxq",
   "claim": "one-shot P2P all-gather decodes GLM faster at TP=2 on one host, tokens unchanged",
   "control": null,
-  "generated_at_utc": "2027-01-02T15:59:31Z",
+  "generated_at_utc": "2027-01-02T18:42:00Z",
   "git": {
     "base_sha": "78ce595e42c1cc8f5bef9d64ef18192bd5bb04ae",
-    "head_sha": "09ab2458c91ddfa469a52e0c0d88800f093c9e37"
+    "head_sha": "e7c7d4c38de366a58b83635ca34300ddeacfa946"
   },
   "os": "linux",
   "pack_id": "tf-receipt-v1",
@@ -21,14 +21,14 @@
       "complete": true,
       "output_sha256": "21c35099be72b17714cf6d4721be8eac3cd7222cfed07c9778faedc1e8c7f9a8",
       "prompt_tokens": 32,
-      "tok_s": 111.583,
+      "tok_s": 111.649,
       "token_sha": "c458486c3513",
       "token_sha256": "c458486c35137af02c6fd6a5eaa1ee9d158699690ec6a2ff3d1db220bac4a23a",
       "tokens": 128,
       "tool_calls": 0,
       "tool_sha256": null,
-      "ttft_s": 0.0527,
-      "wall_s": 1.1998
+      "ttft_s": 0.0526,
+      "wall_s": 1.199
     },
     "logprobs_long": {
       "skipped": "skipped: logprobs are not supported by this model or backend"
@@ -39,13 +39,13 @@
       "complete": true,
       "output_sha256": "d967498e694d9e161f898a0c1bf01cb094f75fed4db87c796243375c83975c74",
       "prompt_tokens": 26,
-      "tok_s": 111.665,
+      "tok_s": 111.679,
       "token_sha": "10a598fa6316",
       "token_sha256": "10a598fa6316089023fc80d842e5e3ff0e8a2fd67e04b0666d16e8b9a70329fb",
       "tokens": 128,
       "tool_calls": 0,
       "tool_sha256": null,
-      "ttft_s": 0.0542,
+      "ttft_s": 0.0544,
       "wall_s": 1.2005
     },
     "prose_seeded": {
@@ -54,14 +54,14 @@
       "complete": true,
       "output_sha256": "93c91864eff8664483c2f01f1fd2ca1c77834bc1e0d8918987f71a5210da0476",
       "prompt_tokens": 19,
-      "tok_s": 112.45,
+      "tok_s": 112.496,
       "token_sha": "ed70b7f70c75",
       "token_sha256": "ed70b7f70c75db2b4909cd344dd2bca89ae33b6cab0e1d1558b4713cda9402dc",
       "tokens": 64,
       "tool_calls": 0,
       "tool_sha256": null,
-      "ttft_s": 0.0429,
-      "wall_s": 0.6121
+      "ttft_s": 0.0426,
+      "wall_s": 0.6115
     },
     "reasoning_greedy": {
       "cache_state": "cold",
@@ -69,36 +69,36 @@
       "complete": true,
       "output_sha256": "5131b977ac451a44bb9adb2cce5e1d92e8887d3c183efb2eb935f2fddab8f13e",
       "prompt_tokens": 41,
-      "tok_s": 111.488,
+      "tok_s": 111.52,
       "token_sha": "b2a789860b82",
       "token_sha256": "b2a789860b82b9ccd436f934cab63528d952554d51198e60db9edc9084699873",
       "tokens": 128,
       "tool_calls": 0,
       "tool_sha256": null,
-      "ttft_s": 0.0575,
-      "wall_s": 1.2056
+      "ttft_s": 0.0569,
+      "wall_s": 1.2047
     }
   },
   "rank_group": "glm53-2x-rtx-pro-6000",
-  "record_sha256": "4b13ec07f6d453f37ddcc2d701ffdedbe03f79b3567097eef7c8ed0fde076858",
+  "record_sha256": "4dd203e37d4571ceabf4fcd83975a952d90b7cad902a9eb6f948839265cd495c",
   "rounds": [
     {
-      "agg_tok_s": 106.1262,
+      "agg_tok_s": 106.2104,
       "arm": "head",
       "index": 0,
-      "median_ttft_s": 0.05345,
-      "prefill_tok_s": 27.9529,
-      "started_at_utc": "2027-01-02T15:59:23.556814Z",
-      "wall_s": 4.221391
+      "median_ttft_s": 0.0535,
+      "prefill_tok_s": 27.9751,
+      "started_at_utc": "2027-01-02T18:41:51.759268Z",
+      "wall_s": 4.218044
     },
     {
-      "agg_tok_s": 106.3626,
+      "agg_tok_s": 106.381,
       "arm": "head",
       "index": 1,
-      "median_ttft_s": 0.0507,
-      "prefill_tok_s": 28.0152,
-      "started_at_utc": "2027-01-02T15:59:27.778273Z",
-      "wall_s": 4.212007
+      "median_ttft_s": 0.0503,
+      "prefill_tok_s": 28.02,
+      "started_at_utc": "2027-01-02T18:41:55.977356Z",
+      "wall_s": 4.211279
     }
   ],
   "schema": "tf-receipt-rank-group-v1",
