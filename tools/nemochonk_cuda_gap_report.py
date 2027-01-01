@@ -54,7 +54,7 @@ MODEL_BUDGETS: tuple[ModelByteBudget, ...] = (
     ModelByteBudget(r"nemochonk-nano-95b-a7b", "nemochonk", "NemoChonk-Nano-95B-A7B (BF16+MXFP4)", 6.00),
     ModelByteBudget(r"ernie-5\.5-flash-preview.*uniform4", "ernie5_5", "ERNIE-5.5-Flash-Preview (4-bit routed)", 20.50),
     ModelByteBudget(r"ernie-5\.5-flash-preview", "ernie5_5", "ERNIE-5.5-Flash-Preview (FP8+MXFP4)", 21.50),
-    ModelByteBudget(r"glm-5\.3-flash-(?:xsfp4|nvfp4|fp4|jammed)", "glm", "GLM-5.3-Flash (FP4/XSFP4)", 18.00),
+    ModelByteBudget(r"glm-5\.3-flash-(?:xsfp4|nvfp4|fp4|jammed|exl3-4bpw)", "glm", "GLM-5.3-Flash (FP4/XSFP4/EXL3-4bpw)", 18.00),
     ModelByteBudget(r"qwen4-35b-a3b.*utq", "qwen4", "Qwen4-35B-A3B (UTQ-3.92bpw)", 2.25),
     ModelByteBudget(r"qwen4-35b-a3b.*nvfp4", "qwen4", "Qwen4-35B-A3B (NVFP4)", 2.45),
     ModelByteBudget(r"qwen4-35b-a3b.*fp8", "qwen4", "Qwen4-35B-A3B (FP8)", 3.60),

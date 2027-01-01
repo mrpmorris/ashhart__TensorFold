@@ -38,7 +38,7 @@ CHECKPOINT_PROFILES: tuple[CheckpointProfile, ...] = (
     CheckpointProfile(r"nemochonk-nano-95b-a7b", "NemoChonk-Nano-95B-A7B (BF16+MXFP4)", 6.00, "~7B active MXFP4+BF16"),
     CheckpointProfile(r"ernie-5\.5-flash-preview.*tfq6-uniform4", "ERNIE-5.5-Flash-Preview (TFQ6-Uniform4-A8)", 20.50, "TFQ6 4-bit routed + FP8 dense"),
     CheckpointProfile(r"ernie-5\.5-flash-preview", "ERNIE-5.5-Flash-Preview (FP8+MXFP4)", 21.50, "FP8 dense + MXFP4 routed"),
-    CheckpointProfile(r"glm-5\.3-flash-(?:xsfp4|nvfp4|fp4|jammed)", "GLM-5.3-Flash (FP4/XSFP4)", 18.00, "~32B active FP4+BF16"),
+    CheckpointProfile(r"glm-5\.3-flash-(?:xsfp4|nvfp4|fp4|jammed|exl3-4bpw)", "GLM-5.3-Flash (FP4/XSFP4/EXL3-4bpw)", 18.00, "~32B active FP4+BF16"),
     CheckpointProfile(r"qwen4-35b-a3b.*utq-3\.92bpw", "Qwen4-35B-A3B (UTQ-3.92bpw)", 2.25, "~3B active UTQ 3.92bpw + BF16"),
     CheckpointProfile(r"qwen4-35b-a3b.*utq", "Qwen4-35B-A3B (UTQ)", 2.25, "~3B active UTQ + BF16"),
     CheckpointProfile(r"qwen4-35b-a3b.*nvfp4", "Qwen4-35B-A3B (NVFP4)", 2.45, "~3B active NVFP4 + BF16"),

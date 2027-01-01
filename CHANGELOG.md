@@ -6,7 +6,7 @@ Each release's page on GitHub has its notes and measurements. See [the 1.0.0 rel
 
 - Server: preserve logprob entries when the decoder emits U+FFFD. Thanks to @Bizuayeu.
 - Qwen4 CUDA: carry fused prompt norm output directly into next attention and readout (`q4wide 10`) with FP32 Gate 4 interval proof, BF16-sum control, and GB10 `sm_121` contract receipts.
-- `glm` (CUDA): the engine stream's small all-gathers between two ranks on one host go by one-shot peer stores over CUDA IPC (`TF_GLM_P2P_GATHER=0` keeps NCCL), byte-identical outputs, decode +2.40% (#12811).
+- `glm` (CUDA): the engine stream's small all-gathers between two ranks on one host go by one-shot peer stores over CUDA IPC (`TF_GLM_P2P_GATHER=0` keeps NCCL), byte-identical outputs (#12811).
 
 Enable native BF16 MTP drafting, Metal vision, and adapters for Qwen4 UTQ checkpoints.
 
